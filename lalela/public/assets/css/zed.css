@@ -1,0 +1,63 @@
+.logo-title {
+    font-size: 24px !important;;
+    font-weight: bold !important;;
+    color: #5b2c6f !important;
+  }
+  
+  .logo-title .highlight {
+    color: #f26b07 !important; /* Makes the "M" blue */
+    font-weight: bolder !important;;
+  }
+  .table-responsive {
+    overflow-y: auto;
+    height: 600px !important;
+
+  }
+    .ck-editor__editable {
+        min-height: 400px; /* Adjust the height here */
+    }
+  
+    .gradient-custom-2 {
+    /* fallback for old browsers */
+    background: #fccb90;
+    
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: -webkit-linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+    
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background: linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+    }
+    .logo-image {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+     
+        width:100px;
+    }
+    
+    @media (min-width: 768px) {
+    .gradient-form {
+    height: 100vh !important;
+    }
+    }
+    @media (min-width: 769px) {
+    .gradient-custom-2 {
+    border-top-right-radius: .3rem;
+    border-bottom-right-radius: .3rem;
+    }
+    }
+  
+    .table-wrapper {
+      max-height: 400px; /* Adjust the height as needed */
+      overflow-y: auto;
+      display: block;
+  }
+
+
+  .table-wrapper tbody {
+      max-height: 300px; /* Set max height for body */
+      overflow-y: scroll;
+      overflow-x: scroll;
+  }
+
+  
